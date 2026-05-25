@@ -1,0 +1,14 @@
+{
+  "name": "blog-platform-root",
+  "version": "1.0.0",
+  "description": "Full-stack Blog Platform using React + Express + MongoDB",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "start-backend": "npm start --prefix backend",
+    "build-frontend": "npm run build --prefix frontend",
+    "seed": "npm run seed --prefix backend"
+  }
+}
