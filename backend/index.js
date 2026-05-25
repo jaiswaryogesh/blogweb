@@ -19,7 +19,9 @@ connectDB();
 const app = express();
 
 // Helmet for security headers
-app.use(helmet());
+app.use(helmet({
+  crossOriginResourcePolicy: { policy: 'cross-origin' },
+}));
 
 // Rate limiter for APIs
 const limiter = rateLimit({
